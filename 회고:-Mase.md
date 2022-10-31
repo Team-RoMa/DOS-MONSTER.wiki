@@ -1,7 +1,8 @@
 # 📌 기술적으로 한 도전들
 - Core Data를 통한 영구 저장소 CRUD
 - Clean Architecture 적용
-- Coordinator Pattern 적용
+- Coordinator Pattern 적용  
+
 (추후 보충 예정)
 
 # 📌 실패와 배운 점
